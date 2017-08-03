@@ -14,7 +14,6 @@
 
 
 ***
+[Random Portal](http://cy-meng.github.io/)
 
-Click this link for a loan: <https://nimble.com.au>
-
-![](https://nimble.com.au/Content/graphics/images/logo-fb.png)
+![](https://static.pexels.com/photos/248797/pexels-photo-248797.jpeg)
